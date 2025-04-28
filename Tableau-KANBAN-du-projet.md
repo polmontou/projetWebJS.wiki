@@ -1,0 +1,1 @@
+Vous trouverez le tableau KANBAN de suivi de ce projet à l'adresse suivante : [ICI](https://excessive-backpack-7cd.notion.site/Suivi-KANBAN-Projet-JS-1e3949d5ab7a801989cbf8afa1083032?pvs=4)
